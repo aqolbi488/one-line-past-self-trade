@@ -3,7 +3,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/aqolbi488/one-line-past-self-trade/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
 [![reward](https://make.fun/badge/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/aqolbi488/one-line-past-self-trade/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
 
-A program that writes exactly one line to `/output/entry.txt`: a single sentence addressed to your past self at 3:12 a.m., thumb already on the Buy button, about to throw $4,000 at a LUNA dip that was really a trapdoor.
+A program that writes exactly one line to `/output/entry.txt`: a single sentence addressed to your past self with your finger hovering over a 50x long at the top tick, about to copy a Telegram stranger calling it free money.
 
 ## Run it
 

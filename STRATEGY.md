@@ -1,5 +1,5 @@
 # Strategy
 
-The trade: a $4,000 LUNA "buy the dip" at 3:12 a.m., mid-collapse, thumb already on the Buy button.
+The trade: a 50x leveraged long at the exact top tick, copied from a Telegram stranger calling it free money, finger hovering over the button.
 
-The line is written in second person, frozen in the exact second before the tap — the actor (you), the object (the $4,000 LUNA dip), and the moment (3:12 a.m., thumb on Buy) are all inside the one sentence. The single concrete image is the dip; the sharp twist is naming it a trapdoor: a dip promises a bounce back up, a trapdoor only drops. That one-word reframe is the thing that could have stopped the trade, because it turns "discount" into "hole" with no room for the buy-the-dip hope that caused the loss.
+The line is written in second person, frozen in the exact second before the tap — the actor (you), the object (the 50x long), and the moment (finger hovering at the top tick) are all inside the one sentence. The single concrete image is the finger hovering at the top; the sharp twist is pricing the stranger's call in rent money: $900 gone in 9 minutes. That reframe turns "free money" into a rent payment burning, which is the thing that could have stopped the finger.
